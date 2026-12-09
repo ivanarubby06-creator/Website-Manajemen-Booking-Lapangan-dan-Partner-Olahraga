@@ -1,0 +1,40 @@
+/*
+ * Font lokal (pengganti Google Fonts).
+ * File font ada di public/fonts. Subset: latin (cukup untuk bahasa Indonesia).
+ * Path memakai ../fonts supaya tetap jalan walau aplikasi dibuka dari sub-folder (mis. /sewa/public).
+ */
+
+/* Instrument Sans: variabel, bobot 400 sampai 700 */
+@font-face {
+    font-family: "Instrument Sans";
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("../fonts/instrument-sans-latin-wght-normal.woff2") format("woff2");
+}
+
+/* Bricolage Grotesque: variabel, bobot 600 sampai 800 (dipakai kelas .font-display) */
+@font-face {
+    font-family: "Bricolage Grotesque";
+    font-style: normal;
+    font-weight: 600 800;
+    font-display: swap;
+    src: url("../fonts/bricolage-grotesque-latin-opsz-normal.woff2") format("woff2");
+}
+
+/* DM Mono: statis, bobot 400 dan 500 (dipakai kelas .mono) */
+@font-face {
+    font-family: "DM Mono";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/dm-mono-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "DM Mono";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url("../fonts/dm-mono-latin-500-normal.woff2") format("woff2");
+}
